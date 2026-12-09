@@ -142,7 +142,8 @@ public class PlatinumArenas extends JavaPlugin {
         if (split.length > 1) {
             minor = Integer.parseInt(split[1]);
 
-            if (split.length > 2) {
+            //Sometimes "build" is present instead of a fix number in paper
+            if (split.length > 2 && !split[2].equals("build")) {
                 fix = Integer.parseInt(split[2]);
             }
         }
